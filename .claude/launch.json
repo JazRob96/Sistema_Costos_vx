@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sistema-costos",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "pnpm@10.34.3", "dev"],
+      "env": { "PORT": "5173", "FIGMA_DEV_SERVER_HOST": "localhost" },
+      "port": 5173
+    }
+  ]
+}

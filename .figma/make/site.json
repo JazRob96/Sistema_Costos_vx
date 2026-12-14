@@ -1,0 +1,11 @@
+{
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "Sistema de Costos de Producción | Print3D",
+  "language": "es"
+}
